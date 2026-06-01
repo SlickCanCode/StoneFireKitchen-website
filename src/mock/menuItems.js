@@ -4,6 +4,30 @@ import LoadedFries from "../assets/LoadedFries-normal.png";
 import SpringRolls from "../assets/SpringRolls-normal.png";
 import MozzarellaSticks from "../assets/MozzarellaSticks-normal.png";
 import ChickenCaesarSalad from "../assets/ChickenCeaserSalad-normal.png";
+import ClassicBeefBurger from "../assets/ClassicBeefBurger-normal.png";
+import CreamyAlfredoPasta from "../assets/CreamyAlfredoPasta-normal.png";
+import JollofRiceCombo from "../assets/JollofRiceCombo-normal.png";
+import FriedRiceSpecial from "../assets/FriedRiceSpecial-normal.png";
+import ChickenWrap from "../assets/ChickenWrap-normal.png";
+import PepperoniPizza from "../assets/PepperoniPizza-normal.png";
+import BbqRibs from "../assets/BbqRibs-normal.png";
+import GrilledChickenPlatter from "../assets/GrilledChickenPlatter-normal.png";
+import SteakAndFries from "../assets/SteakAndFries-normal.png";
+import SuyaBeefSkewers from "../assets/SuyaBeefSkewers-normal.png";
+import LambChops from "../assets/LambChops-normal.png";
+import MixedGrillCombo from "../assets/MixedGrillCombo-normal.png";
+import GrilledSalmon from "../assets/GrilledSalmon-normal.png";
+import ShrimpAlfredoPasta from "../assets/ShrimpAlfredoPasta-normal.png";
+import FishAndChips from "../assets/FishAndChips-normal.png";
+import SeafoodRice from "../assets/SeafoodRice-normal.png";
+import LobsterTail from "../assets/LobsterTail-normal.png";
+import CrispyCalamari from "../assets/CrispyCalamari-normal.png";
+import ChocolateLavaCake from "../assets/ChocolateLavaCake-normal.png";
+import CheesecakeSlice from "../assets/CheesecakeSlice-normal.png";
+import IcecreamBowl from "../assets/IcecreamBowl-normal.png";
+import BrownieSundae from "../assets/BrownieSundae-normal.png";
+import PancakesStack from "../assets/PancakesStack-normal.png";
+import FruitParfait from "../assets/FruitParfait-normal.png";
 
 
 
@@ -186,7 +210,7 @@ export const menuItems = [
     name: "BBQ Ribs",
     description: "Tender ribs glazed with smoky BBQ sauce.",
     price: 28000,
-    image: "",
+    image: BbqRibs,
     cookingTime: "30 minutes",
     categoryId: "cat-3",
     slug: "bbq-ribs",
@@ -200,7 +224,7 @@ export const menuItems = [
     name: "Grilled Chicken Platter",
     description: "Perfectly grilled chicken served with a side.",
     price: 18000,
-    image: "",
+    image: GrilledChickenPlatter,
     cookingTime: "22 minutes",
     categoryId: "cat-3",
     slug: "grilled-chicken-platter",
@@ -214,7 +238,7 @@ export const menuItems = [
     name: "Steak & Fries",
     description: "Grilled steak paired with crispy fries.",
     price: 32000,
-    image: "",
+    image: SteakAndFries,
     cookingTime: "25 minutes",
     categoryId: "cat-3",
     slug: "steak-and-fries",
@@ -228,7 +252,7 @@ export const menuItems = [
     name: "Suya Beef Skewers",
     description: "Spicy Nigerian-style beef skewers grilled to perfection.",
     price: 14000,
-    image: "",
+    image: SuyaBeefSkewers,
     cookingTime: "18 minutes",
     categoryId: "cat-3",
     slug: "suya-beef-skewers",
@@ -242,7 +266,7 @@ export const menuItems = [
     name: "Lamb Chops",
     description: "Juicy lamb chops grilled with signature seasoning.",
     price: 35000,
-    image: "",
+    image: LambChops,
     cookingTime: "28 minutes",
     categoryId: "cat-3",
     slug: "lamb-chops",
@@ -256,7 +280,7 @@ export const menuItems = [
     name: "Mixed Grill Combo",
     description: "A hearty platter featuring multiple grilled favorites.",
     price: 40000,
-    image: "",
+    image: MixedGrillCombo,
     cookingTime: "35 minutes",
     categoryId: "cat-3",
     slug: "mixed-grill-combo",
@@ -272,7 +296,7 @@ export const menuItems = [
     name: "Grilled Salmon",
     description: "Fresh salmon grilled and finished with sauce.",
     price: 30000,
-    image: "",
+    image: GrilledSalmon,
     cookingTime: "25 minutes",
     categoryId: "cat-4",
     slug: "grilled-salmon",
@@ -286,7 +310,7 @@ export const menuItems = [
     name: "Shrimp Alfredo Pasta",
     description: "Creamy Alfredo pasta loaded with juicy shrimp.",
     price: 22000,
-    image: "",
+    image: ShrimpAlfredoPasta,
     cookingTime: "22 minutes",
     categoryId: "cat-4",
     slug: "shrimp-alfredo-pasta",
@@ -300,7 +324,7 @@ export const menuItems = [
     name: "Fish & Chips",
     description: "Crispy battered fish served with golden fries.",
     price: 18000,
-    image: "",
+    image: FishAndChips,
     cookingTime: "20 minutes",
     categoryId: "cat-4",
     slug: "fish-and-chips",
@@ -314,7 +338,7 @@ export const menuItems = [
     name: "Seafood Rice",
     description: "Flavor-packed rice loaded with fresh seafood.",
     price: 24000,
-    image: "",
+    image: SeafoodRice,
     cookingTime: "25 minutes",
     categoryId: "cat-4",
     slug: "seafood-rice",
@@ -328,7 +352,7 @@ export const menuItems = [
     name: "Lobster Tail",
     description: "Succulent lobster tail served with your choice of side.",
     price: 45000,
-    image: "",
+    image: LobsterTail,
     cookingTime: "30 minutes",
     categoryId: "cat-4",
     slug: "lobster-tail",
@@ -342,7 +366,7 @@ export const menuItems = [
     name: "Crispy Calamari",
     description: "Lightly battered calamari rings served with dip.",
     price: 15000,
-    image: "",
+    image: CrispyCalamari,
     cookingTime: "15 minutes",
     categoryId: "cat-4",
     slug: "crispy-calamari",
@@ -357,7 +381,7 @@ export const menuItems = [
     name: "Chocolate Lava Cake",
     description: "Warm chocolate cake with a molten center.",
     price: 9000,
-    image: "",
+    image: ChocolateLavaCake,
     cookingTime: "12 minutes",
     categoryId: "cat-5",
     slug: "chocolate-lava-cake",
@@ -371,7 +395,7 @@ export const menuItems = [
     name: "Cheesecake Slice",
     description: "Creamy cheesecake topped with fruit goodness.",
     price: 8500,
-    image: "",
+    image: CheesecakeSlice,
     cookingTime: "5 minutes",
     categoryId: "cat-5",
     slug: "cheesecake-slice",
@@ -384,7 +408,7 @@ export const menuItems = [
     name: "Ice Cream Bowl",
     description: "Refreshing ice cream served in your favorite flavor.",
     price: 6000,
-    image: "",
+    image: IcecreamBowl,
     cookingTime: "3 minutes",
     categoryId: "cat-5",
     slug: "ice-cream-bowl",
@@ -398,7 +422,7 @@ export const menuItems = [
     name: "Brownie Sundae",
     description: "Chocolate brownie topped with ice cream.",
     price: 8000,
-    image: "",
+    image: BrownieSundae,
     cookingTime: "8 minutes",
     categoryId: "cat-5",
     slug: "brownie-sundae",
@@ -412,7 +436,7 @@ export const menuItems = [
     name: "Pancakes Stack",
     description: "Fluffy pancakes served with sweet toppings.",
     price: 8500,
-    image: "",
+    image: PancakesStack,
     cookingTime: "12 minutes",
     categoryId: "cat-5",
     slug: "pancakes-stack",
@@ -426,7 +450,7 @@ export const menuItems = [
     name: "Fruit Parfait",
     description: "Layers of fresh fruit and creamy goodness.",
     price: 7000,
-    image: "",
+    image: FruitParfait,
     cookingTime: "5 minutes",
     categoryId: "cat-5",
     slug: "fruit-parfait",
