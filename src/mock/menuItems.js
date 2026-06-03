@@ -28,6 +28,12 @@ import IcecreamBowl from "../assets/IcecreamBowl-normal.png";
 import BrownieSundae from "../assets/BrownieSundae-normal.png";
 import PancakesStack from "../assets/PancakesStack-normal.png";
 import FruitParfait from "../assets/FruitParfait-normal.png";
+import FreshLemonade from "../assets/FreshLemonade-normal.png";
+import Milkshake from "../assets/Milkshake-normal.png";
+import IcedCoffee from "../assets/IcedCoffee-normal.png";
+import Smoothie from "../assets/Smoothie-normal.png";
+import SoftDrinks from "../assets/Softdrinks-normal.png";
+import Mocktail from "../assets/Mocktail-normal.png";
 
 
 
@@ -465,7 +471,7 @@ export const menuItems = [
     name: "Fresh Lemonade",
     description: "Refreshing lemonade made from fresh lemons.",
     price: 5000,
-    image: "",
+    image: FreshLemonade,
     cookingTime: "3 minutes",
     categoryId: "cat-6",
     slug: "fresh-lemonade",
@@ -479,7 +485,7 @@ export const menuItems = [
     name: "Milkshake",
     description: "Creamy handcrafted milkshake in classic flavors.",
     price: 7000,
-    image: "",
+    image: Milkshake,
     cookingTime: "5 minutes",
     categoryId: "cat-6",
     slug: "milkshake",
@@ -493,7 +499,7 @@ export const menuItems = [
     name: "Iced Coffee",
     description: "Chilled coffee blended for a smooth finish.",
     price: 6000,
-    image: "",
+    image: IcedCoffee,
     cookingTime: "4 minutes",
     categoryId: "cat-6",
     slug: "iced-coffee",
@@ -507,7 +513,7 @@ export const menuItems = [
     name: "Smoothie",
     description: "Fresh fruit smoothie packed with flavor.",
     price: 7000,
-    image: "",
+    image: Smoothie,
     cookingTime: "5 minutes",
     categoryId: "cat-6",
     slug: "smoothie",
@@ -521,7 +527,7 @@ export const menuItems = [
     name: "Soft Drinks",
     description: "Classic chilled soft drinks served cold.",
     price: 2500,
-    image: "",
+    image: SoftDrinks,
     cookingTime: "1 minute",
     categoryId: "cat-6",
     slug: "soft-drinks",
@@ -535,7 +541,7 @@ export const menuItems = [
     name: "Mocktail",
     description: "A vibrant alcohol-free cocktail bursting with flavor.",
     price: 6500,
-    image: "",
+    image: Mocktail,
     cookingTime: "5 minutes",
     categoryId: "cat-6",
     slug: "mocktail",
